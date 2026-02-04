@@ -1,0 +1,15 @@
+Introduction to React Router:
+    React Router is a powerful library used in React.js applications to handle navigation between different pages or components without reloading the entire web page.
+    It allows you to create a Single Page Application (SPA), where the user can move between different views (like Home, About, Contact, etc.) smoothly and efficiently.
+    With React Router, you can define routes (URLs) and specify which component should be displayed when a particular path is visited.
+
+    Key Features
+        Dynamic Routing – Routes are created as components, so they can be changed or loaded dynamically.
+        Single Page Navigation – Changes only the part of the page, not the whole page.
+        Nested Routes – You can create routes inside routes.
+        URL Parameters & Query Strings – Used to pass dynamic data through the URL.
+        Navigation Components – Provides <Link> and <NavLink> for navigation.
+        Programmatic Navigation – Navigate using functions like useNavigate().
+
+Install (Terminal): npm install react-router-dom
+  

@@ -1,0 +1,94 @@
+Workflow:
+
+START
+  ↓
+Component Mount
+  ↓
+Render UI
+  ↓
+useEffect([])  ← API call
+  ↓
+User Action
+  ↓
+State / Props Change
+  ↓
+Re-render
+  ↓
+useEffect([deps])
+  ↓
+Page Change?
+  ↓
+YES → Cleanup → Unmount → END
+  ↓
+NO  → Wait for next update
+
+
+🧭 React Life Cycle – Workflow (Thanglish Explanation)
+
+START
+👉 React app start aagudhu
+
+↓
+
+Component Mount
+👉 Component first time create aagudhu
+👉 Screen-la varathukku ready aagudhu
+
+↓
+
+Render UI
+👉 JSX DOM-la paint aagudhu
+👉 User-ku UI visible aagudhu
+
+↓
+
+useEffect([]) ← API call
+👉 Page open aana udane
+👉 API call / initial data load nadakkum
+👉 Empty dependency na once mattum run aagum
+
+↓
+
+User Action
+👉 User button click pannuvaan
+👉 Input type pannuvaan
+👉 Scroll / submit pannuvaan
+
+↓
+
+State / Props Change
+👉 setState() / useState() call aagum
+👉 Parent irundhu new props varum
+
+↓
+
+Re-render
+👉 Component marubadi render aagum
+👉 Updated data UI-la reflect aagum
+
+↓
+
+useEffect([deps])
+👉 Dependency change aana mattum
+👉 Andha effect again run aagum
+👉 Validation / API re-fetch nadakkum
+
+↓
+
+Page Change?
+👉 User vera page pograana?
+👉 Component innum venuma nu check
+
+↓
+
+YES → Cleanup → Unmount → END
+👉 Component remove aagudhu
+👉 Timer / event clear pannum
+👉 Memory leak avoid pannum
+
+↓
+
+NO → Wait for next update
+👉 App idle-la irukkum
+👉 Next user action wait pannum
+

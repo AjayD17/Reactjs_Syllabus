@@ -1,0 +1,58 @@
+1. What is DOM?
+    DOM = Document Object Model
+    It is a programming interface for HTML and XML documents.
+    DOM represents the page as a tree of objects (nodes) that JavaScript can manipulate.
+    Every element, attribute, and text in the HTML becomes a node in the DOM tree.
+
+Workflow:
+
+        html
+    ├── head
+    │   └── title
+    │       └── "My Page"
+    └── body
+        ├── h1
+        │   └── "Hello Ajay"
+        └── p
+         └── "Welcome to React!"
+
+    Note:
+        html → root node
+        head and body → children of html
+        title → child of head
+        h1 and p → children of body
+        Text inside elements → text nodes
+
+
+2. What is React DOM?
+    React DOM is the library that connects React components to the browser’s DOM.
+    It takes React elements (JSX) and renders them into real DOM nodes in the browser.
+    React DOM ensures the updates are efficient using Virtual DOM + Reconciliation.
+
+
+3. What is Virtual DOM?
+    Virtual DOM (VDOM) is a lightweight JavaScript object representation of the real DOM.
+    React creates a Virtual DOM first before updating the real DOM.
+    It is fast because it exists in memory and not in the browser’s real DOM.
+    React uses it to decide the minimal set of changes needed in the real DOM.
+
+    In simple words:
+    Virtual DOM = a copy of the real DOM in memory that React uses to figure out what actually changed before touching the real DOM.
+
+
+4. What is Reconciliation?
+    Reconciliation is React’s process to update the real DOM efficiently.
+    Every time a component re-renders (state/props change), React creates a new Virtual DOM.
+    React compares the new Virtual DOM with the previous Virtual DOM (this is called diffing).
+    React then updates only the parts of the real DOM that changed, skipping the unchanged parts.
+
+
+Workflow:
+    React JSX/components → Virtual DOM (Copy of the normal DOM) + Reconciliation (Updated the codes) → React DOM (JSX) → finally normal DOM (JS).
+
+
+Important Thing:
+    JSX is an easy-to-write, HTML-like syntax used in React. Browsers cannot understand JSX directly.
+    React converts JSX into JavaScript objects (using React.createElement), which are stored in the Virtual DOM.
+    Then, React DOM updates the real DOM in the browser efficiently.
+

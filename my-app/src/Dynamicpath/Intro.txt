@@ -1,0 +1,19 @@
+Dynamic Path React:
+    In React, Dynamic Routing (or Dynamic Path) means the URL value changes dynamically, 
+and based on that changing value, different data or pages are rendered in the application.
+
+Installation:
+    npm install react-router-dom
+
+Example Situation (Real life):
+    /users/1
+    /users/2
+    /products/101
+    /products/102
+
+    1, 2, 101, 102 — dynamic values.
+
+Example:
+    App.jsx – Dynamic Route creating.
+    User.jsx - Dynamic value fetching.
+

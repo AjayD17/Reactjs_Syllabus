@@ -1,0 +1,15 @@
+Introduction to React Cleanup:
+    React Cleanup is used to stop unnecessary tasks when a component is removed.
+    It helps clear timers, event listeners, and API calls.
+    Cleanup prevents memory leaks and performance issues.
+    It is written inside the useEffect hook as a return function.
+    React Cleanup keeps the application fast and stable.
+
+Examples:
+    | Use case         | Cleanup             |
+    | ---------------- | ------------------- |
+    | setInterval      | clearInterval       |
+    | setTimeout       | clearTimeout        |
+    | addEventListener | removeEventListener |
+    | API fetch        | AbortController     |
+    | WebSocket        | close()             |

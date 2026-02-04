@@ -1,0 +1,35 @@
+Introduction: useContext
+    To avoid props drilling
+    To use the same data across multiple components
+    To share data globally in a React application
+
+    useContext is used to access data provided by the Context API, 
+    which helps avoid props drilling in React applications.
+
+Key Points:
+    createContext() → create context
+    Provider → send data
+    useContext() → receive data
+    No props drilling 
+
+    ✔ Avoiding props drilling → Context API
+    ✔ Accessing/using context data → useContext hook
+
+
+Workflow:
+    CreateContext.jsx  →  ProvideContext.jsx  →  UserContext.jsx
+        (Create)              (Provide)             (Consume)
+
+
+| Part              | File               |
+| ----------------- | ------------------ |
+| Pipe              | CreateContext.jsx  |
+| Tank (water fill) | ProvideContext.jsx |
+| Tap (use water)   | UserContext.jsx    |
+
+
+Can you get water by opening a tap without a water tank?
+    Ans: No
+Can useContext work without a Context Provider?
+    Ans: No
+

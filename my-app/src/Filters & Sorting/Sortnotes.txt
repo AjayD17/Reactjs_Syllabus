@@ -1,0 +1,63 @@
+Example:
+    Return value	            Meaning
+    Negative (< 0)	        a first, b second...
+    Zero (0)	           a and b order same...
+    Positive (> 0)	        b first,  a second...
+
+Eg: 1
+numbers = [20, 5, 15, 40, 10, 25, 35];
+numbers.sort((a, b) => a - b);
+    1.) Compare 20 and 5
+            20 - 5 = 15 → positive → swap
+            Array → [5, 20, 15, 40, 10, 25, 35]
+
+    2.) Compare 20 and 15
+            20 - 15 = 5 → positive → swap
+            Array → [5, 15, 20, 40, 10, 25, 35]
+
+    3.) Compare 20 and 40
+            20 - 40 = -20 → negative → keep as is
+            Array → [5, 15, 20, 40, 10, 25, 35]
+
+    4.) Compare 40 and 10
+            40 - 10 = 30 → positive → swap
+            Array → [5, 15, 20, 10, 40, 25, 35]
+
+    5.) Compare 40 and 25
+            40 - 25 = 15 → positive → swap
+            Array → [5, 15, 20, 10, 25, 40, 35]
+
+    6.) Compare 40 and 35
+            40 - 35 = 5 → positive → swap
+            Array → [5, 15, 20, 10, 25, 35, 40]
+    
+
+Eg: 2
+numbers = [20, 5, 15, 40, 10, 25, 35];
+numbers.sort((a, b) => b - a);
+
+    Step 1 → Compare (20, 5)
+        b - a = 5 - 20 = -15 → negative → swap
+        Array → [5, 20, 15, 40, 10, 25, 35]
+
+    Step 2 → Compare (20, 15)
+        b - a = 15 - 20 = -5 → negative → swap
+        Array → [5, 15, 20, 40, 10, 25, 35]
+
+    Step 3 → Compare (20, 40)
+        b - a = 40 - 20 = +20 → positive → keep as is
+        Array → [5, 15, 20, 40, 10, 25, 35]
+
+    Step 4 → Compare (40, 10)
+        b - a = 10 - 40 = -30 → negative → swap
+        Array → [5, 15, 20, 10, 40, 25, 35]
+
+    Step 5 → Compare (40, 25)
+        b - a = 25 - 40 = -15 → negative → swap
+        Array → [5, 15, 20, 10, 25, 40, 35]
+
+    Step 6 → Compare (40, 35)
+        b - a = 35 - 40 = -5 → negative → swap
+        Array → [5, 15, 20, 10, 25, 35, 40]
+
+        
